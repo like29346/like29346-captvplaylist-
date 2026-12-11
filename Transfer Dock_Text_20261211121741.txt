@@ -1,0 +1,213 @@
+
+#EXTM3U
+
+# ===== MOVIES =====
+
+#EXTINF:-1 tvg-logo="POSTER_URL_001" group-title="Movies",Movie 01 | मूवी 01
+VIDEO_URL_001
+#EXTINF:-1 tvg-logo="POSTER_URL_002" group-title="Movies",Movie 02 | मूवी 02
+VIDEO_URL_002
+#EXTINF:-1 tvg-logo="POSTER_URL_003" group-title="Movies",Movie 03 | मूवी 03
+VIDEO_URL_003
+#EXTINF:-1 tvg-logo="POSTER_URL_004" group-title="Movies",Movie 04 | मूवी 04
+VIDEO_URL_004
+#EXTINF:-1 tvg-logo="POSTER_URL_005" group-title="Movies",Movie 05 | मूवी 05
+VIDEO_URL_005
+#EXTINF:-1 tvg-logo="POSTER_URL_006" group-title="Movies",Movie 06 | मूवी 06
+VIDEO_URL_006
+#EXTINF:-1 tvg-logo="POSTER_URL_007" group-title="Movies",Movie 07 | मूवी 07
+VIDEO_URL_007
+#EXTINF:-1 tvg-logo="POSTER_URL_008" group-title="Movies",Movie 08 | मूवी 08
+VIDEO_URL_008
+#EXTINF:-1 tvg-logo="POSTER_URL_009" group-title="Movies",Movie 09 | मूवी 09
+VIDEO_URL_009
+#EXTINF:-1 tvg-logo="POSTER_URL_010" group-title="Movies",Movie 10 | मूवी 10
+VIDEO_URL_010
+#EXTINF:-1 tvg-logo="POSTER_URL_011" group-title="Movies",Movie 11 | मूवी 11
+VIDEO_URL_011
+#EXTINF:-1 tvg-logo="POSTER_URL_012" group-title="Movies",Movie 12 | मूवी 12
+VIDEO_URL_012
+#EXTINF:-1 tvg-logo="POSTER_URL_013" group-title="Movies",Movie 13 | मूवी 13
+VIDEO_URL_013
+#EXTINF:-1 tvg-logo="POSTER_URL_014" group-title="Movies",Movie 14 | मूवी 14
+VIDEO_URL_014
+#EXTINF:-1 tvg-logo="POSTER_URL_015" group-title="Movies",Movie 15 | मूवी 15
+VIDEO_URL_015
+#EXTINF:-1 tvg-logo="POSTER_URL_016" group-title="Movies",Movie 16 | मूवी 16
+VIDEO_URL_016
+#EXTINF:-1 tvg-logo="POSTER_URL_017" group-title="Movies",Movie 17 | मूवी 17
+VIDEO_URL_017
+#EXTINF:-1 tvg-logo="POSTER_URL_018" group-title="Movies",Movie 18 | मूवी 18
+VIDEO_URL_018
+#EXTINF:-1 tvg-logo="POSTER_URL_019" group-title="Movies",Movie 19 | मूवी 19
+VIDEO_URL_019
+#EXTINF:-1 tvg-logo="POSTER_URL_020" group-title="Movies",Movie 20 | मूवी 20
+VIDEO_URL_020
+#EXTINF:-1 tvg-logo="POSTER_URL_021" group-title="Movies",Movie 21 | मूवी 21
+VIDEO_URL_021
+#EXTINF:-1 tvg-logo="POSTER_URL_022" group-title="Movies",Movie 22 | मूवी 22
+VIDEO_URL_022
+#EXTINF:-1 tvg-logo="POSTER_URL_023" group-title="Movies",Movie 23 | मूवी 23
+VIDEO_URL_023
+#EXTINF:-1 tvg-logo="POSTER_URL_024" group-title="Movies",Movie 24 | मूवी 24
+VIDEO_URL_024
+#EXTINF:-1 tvg-logo="POSTER_URL_025" group-title="Movies",Movie 25 | मूवी 25
+VIDEO_URL_025
+
+# ===== WEB SERIES =====
+
+#EXTINF:-1 tvg-logo="POSTER_URL_026" group-title="Web Series",Series 01 | सीरीज 01
+VIDEO_URL_026
+#EXTINF:-1 tvg-logo="POSTER_URL_027" group-title="Web Series",Series 02 | सीरीज 02
+VIDEO_URL_027
+#EXTINF:-1 tvg-logo="POSTER_URL_028" group-title="Web Series",Series 03 | सीरीज 03
+VIDEO_URL_028
+#EXTINF:-1 tvg-logo="POSTER_URL_029" group-title="Web Series",Series 04 | सीरीज 04
+VIDEO_URL_029
+#EXTINF:-1 tvg-logo="POSTER_URL_030" group-title="Web Series",Series 05 | सीरीज 05
+VIDEO_URL_030
+#EXTINF:-1 tvg-logo="POSTER_URL_031" group-title="Web Series",Series 06 | सीरीज 06
+VIDEO_URL_031
+#EXTINF:-1 tvg-logo="POSTER_URL_032" group-title="Web Series",Series 07 | सीरीज 07
+VIDEO_URL_032
+#EXTINF:-1 tvg-logo="POSTER_URL_033" group-title="Web Series",Series 08 | सीरीज 08
+VIDEO_URL_033
+#EXTINF:-1 tvg-logo="POSTER_URL_034" group-title="Web Series",Series 09 | सीरीज 09
+VIDEO_URL_034
+#EXTINF:-1 tvg-logo="POSTER_URL_035" group-title="Web Series",Series 10 | सीरीज 10
+VIDEO_URL_035
+#EXTINF:-1 tvg-logo="POSTER_URL_036" group-title="Web Series",Series 11 | सीरीज 11
+VIDEO_URL_036
+#EXTINF:-1 tvg-logo="POSTER_URL_037" group-title="Web Series",Series 12 | सीरीज 12
+VIDEO_URL_037
+#EXTINF:-1 tvg-logo="POSTER_URL_038" group-title="Web Series",Series 13 | सीरीज 13
+VIDEO_URL_038
+#EXTINF:-1 tvg-logo="POSTER_URL_039" group-title="Web Series",Series 14 | सीरीज 14
+VIDEO_URL_039
+#EXTINF:-1 tvg-logo="POSTER_URL_040" group-title="Web Series",Series 15 | सीरीज 15
+VIDEO_URL_040
+#EXTINF:-1 tvg-logo="POSTER_URL_041" group-title="Web Series",Series 16 | सीरीज 16
+VIDEO_URL_041
+#EXTINF:-1 tvg-logo="POSTER_URL_042" group-title="Web Series",Series 17 | सीरीज 17
+VIDEO_URL_042
+#EXTINF:-1 tvg-logo="POSTER_URL_043" group-title="Web Series",Series 18 | सीरीज 18
+VIDEO_URL_043
+#EXTINF:-1 tvg-logo="POSTER_URL_044" group-title="Web Series",Series 19 | सीरीज 19
+VIDEO_URL_044
+#EXTINF:-1 tvg-logo="POSTER_URL_045" group-title="Web Series",Series 20 | सीरीज 20
+VIDEO_URL_045
+#EXTINF:-1 tvg-logo="POSTER_URL_046" group-title="Web Series",Series 21 | सीरीज 21
+VIDEO_URL_046
+#EXTINF:-1 tvg-logo="POSTER_URL_047" group-title="Web Series",Series 22 | सीरीज 22
+VIDEO_URL_047
+#EXTINF:-1 tvg-logo="POSTER_URL_048" group-title="Web Series",Series 23 | सीरीज 23
+VIDEO_URL_048
+#EXTINF:-1 tvg-logo="POSTER_URL_049" group-title="Web Series",Series 24 | सीरीज 24
+VIDEO_URL_049
+#EXTINF:-1 tvg-logo="POSTER_URL_050" group-title="Web Series",Series 25 | सीरीज 25
+VIDEO_URL_050
+
+# ===== TV SHOWS =====
+
+#EXTINF:-1 tvg-logo="POSTER_URL_051" group-title="TV Shows",TV Show 01 | टीवी शो 01
+VIDEO_URL_051
+#EXTINF:-1 tvg-logo="POSTER_URL_052" group-title="TV Shows",TV Show 02 | टीवी शो 02
+VIDEO_URL_052
+#EXTINF:-1 tvg-logo="POSTER_URL_053" group-title="TV Shows",TV Show 03 | टीवी शो 03
+VIDEO_URL_053
+#EXTINF:-1 tvg-logo="POSTER_URL_054" group-title="TV Shows",TV Show 04 | टीवी शो 04
+VIDEO_URL_054
+#EXTINF:-1 tvg-logo="POSTER_URL_055" group-title="TV Shows",TV Show 05 | टीवी शो 05
+VIDEO_URL_055
+#EXTINF:-1 tvg-logo="POSTER_URL_056" group-title="TV Shows",TV Show 06 | टीवी शो 06
+VIDEO_URL_056
+#EXTINF:-1 tvg-logo="POSTER_URL_057" group-title="TV Shows",TV Show 07 | टीवी शो 07
+VIDEO_URL_057
+#EXTINF:-1 tvg-logo="POSTER_URL_058" group-title="TV Shows",TV Show 08 | टीवी शो 08
+VIDEO_URL_058
+#EXTINF:-1 tvg-logo="POSTER_URL_059" group-title="TV Shows",TV Show 09 | टीवी शो 09
+VIDEO_URL_059
+#EXTINF:-1 tvg-logo="POSTER_URL_060" group-title="TV Shows",TV Show 10 | टीवी शो 10
+VIDEO_URL_060
+#EXTINF:-1 tvg-logo="POSTER_URL_061" group-title="TV Shows",TV Show 11 | टीवी शो 11
+VIDEO_URL_061
+#EXTINF:-1 tvg-logo="POSTER_URL_062" group-title="TV Shows",TV Show 12 | टीवी शो 12
+VIDEO_URL_062
+#EXTINF:-1 tvg-logo="POSTER_URL_063" group-title="TV Shows",TV Show 13 | टीवी शो 13
+VIDEO_URL_063
+#EXTINF:-1 tvg-logo="POSTER_URL_064" group-title="TV Shows",TV Show 14 | टीवी शो 14
+VIDEO_URL_064
+#EXTINF:-1 tvg-logo="POSTER_URL_065" group-title="TV Shows",TV Show 15 | टीवी शो 15
+VIDEO_URL_065
+#EXTINF:-1 tvg-logo="POSTER_URL_066" group-title="TV Shows",TV Show 16 | टीवी शो 16
+VIDEO_URL_066
+#EXTINF:-1 tvg-logo="POSTER_URL_067" group-title="TV Shows",TV Show 17 | टीवी शो 17
+VIDEO_URL_067
+#EXTINF:-1 tvg-logo="POSTER_URL_068" group-title="TV Shows",TV Show 18 | टीवी शो 18
+VIDEO_URL_068
+#EXTINF:-1 tvg-logo="POSTER_URL_069" group-title="TV Shows",TV Show 19 | टीवी शो 19
+VIDEO_URL_069
+#EXTINF:-1 tvg-logo="POSTER_URL_070" group-title="TV Shows",TV Show 20 | टीवी शो 20
+VIDEO_URL_070
+#EXTINF:-1 tvg-logo="POSTER_URL_071" group-title="TV Shows",TV Show 21 | टीवी शो 21
+VIDEO_URL_071
+#EXTINF:-1 tvg-logo="POSTER_URL_072" group-title="TV Shows",TV Show 22 | टीवी शो 22
+VIDEO_URL_072
+#EXTINF:-1 tvg-logo="POSTER_URL_073" group-title="TV Shows",TV Show 23 | टीवी शो 23
+VIDEO_URL_073
+#EXTINF:-1 tvg-logo="POSTER_URL_074" group-title="TV Shows",TV Show 24 | टीवी शो 24
+VIDEO_URL_074
+#EXTINF:-1 tvg-logo="POSTER_URL_075" group-title="TV Shows",TV Show 25 | टीवी शो 25
+
+# ===== LIVE TV =====
+
+#EXTINF:-1 tvg-logo="POSTER_URL_076" group-title="Live TV",Channel 01
+VIDEO_URL_076
+#EXTINF:-1 tvg-logo="POSTER_URL_077" group-title="Live TV",Channel 02
+VIDEO_URL_077
+#EXTINF:-1 tvg-logo="POSTER_URL_078" group-title="Live TV",Channel 03
+VIDEO_URL_078
+#EXTINF:-1 tvg-logo="POSTER_URL_079" group-title="Live TV",Channel 04
+VIDEO_URL_079
+#EXTINF:-1 tvg-logo="POSTER_URL_080" group-title="Live TV",Channel 05
+VIDEO_URL_080
+#EXTINF:-1 tvg-logo="POSTER_URL_081" group-title="Live TV",Channel 06
+VIDEO_URL_081
+#EXTINF:-1 tvg-logo="POSTER_URL_082" group-title="Live TV",Channel 07
+VIDEO_URL_082
+#EXTINF:-1 tvg-logo="POSTER_URL_083" group-title="Live TV",Channel 08
+VIDEO_URL_083
+#EXTINF:-1 tvg-logo="POSTER_URL_084" group-title="Live TV",Channel 09
+VIDEO_URL_084
+#EXTINF:-1 tvg-logo="POSTER_URL_085" group-title="Live TV",Channel 10
+VIDEO_URL_085
+#EXTINF:-1 tvg-logo="POSTER_URL_086" group-title="Live TV",Channel 11
+VIDEO_URL_086
+#EXTINF:-1 tvg-logo="POSTER_URL_087" group-title="Live TV",Channel 12
+VIDEO_URL_087
+#EXTINF:-1 tvg-logo="POSTER_URL_088" group-title="Live TV",Channel 13
+VIDEO_URL_088
+#EXTINF:-1 tvg-logo="POSTER_URL_089" group-title="Live TV",Channel 14
+VIDEO_URL_089
+#EXTINF:-1 tvg-logo="POSTER_URL_090" group-title="Live TV",Channel 15
+VIDEO_URL_090
+#EXTINF:-1 tvg-logo="POSTER_URL_091" group-title="Live TV",Channel 16
+VIDEO_URL_091
+#EXTINF:-1 tvg-logo="POSTER_URL_092" group-title="Live TV",Channel 17
+VIDEO_URL_092
+#EXTINF:-1 tvg-logo="POSTER_URL_093" group-title="Live TV",Channel 18
+VIDEO_URL_093
+#EXTINF:-1 tvg-logo="POSTER_URL_094" group-title="Live TV",Channel 19
+VIDEO_URL_094
+#EXTINF:-1 tvg-logo="POSTER_URL_095" group-title="Live TV",Channel 20
+VIDEO_URL_095
+#EXTINF:-1 tvg-logo="POSTER_URL_096" group-title="Live TV",Channel 21
+VIDEO_URL_096
+#EXTINF:-1 tvg-logo="POSTER_URL_097" group-title="Live TV",Channel 22
+VIDEO_URL_097
+#EXTINF:-1 tvg-logo="POSTER_URL_098" group-title="Live TV",Channel 23
+VIDEO_URL_098
+#EXTINF:-1 tvg-logo="POSTER_URL_099" group-title="Live TV",Channel 24
+VIDEO_URL_099
+#EXTINF:-1 tvg-logo="POSTER_URL_100" group-title="Live TV",Channel 25
+VIDEO_URL_100
