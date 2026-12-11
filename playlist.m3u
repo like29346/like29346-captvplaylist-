@@ -3,8 +3,8 @@
 
 # ===== MOVIES =====
 
-#EXTINF:-1 tvg-logo="POSTER_URL_001" group-title="Movies",Movie 01 | मूवी 01
-VIDEO_URL_001
+#EXTINF:-1 tvg-logo="https://wp-socialnation-assets.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/09/07104708/BIG-BOSS-Season-20.png" group-title="ott",BIGG BOSS 96
+https://vod01.akt.hotstar-cdn.net/videos/football/incagbsgallow-biggboss-hin-2026-1540084760/1540084761/463d399649ec40378a6127738da037da/index_9.m3u8
 #EXTINF:-1 tvg-logo="POSTER_URL_002" group-title="Movies",Movie 02 | मूवी 02
 VIDEO_URL_002
 #EXTINF:-1 tvg-logo="POSTER_URL_003" group-title="Movies",Movie 03 | मूवी 03
