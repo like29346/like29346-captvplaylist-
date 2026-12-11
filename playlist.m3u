@@ -5,8 +5,8 @@
 
 #EXTINF:-1 tvg-logo="https://wp-socialnation-assets.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/09/07104708/BIG-BOSS-Season-20.png" group-title="ott",BIGG BOSS 96
 https://vod01.akt.hotstar-cdn.net/videos/football/incagbsgallow-biggboss-hin-2026-1540084760/1540084761/463d399649ec40378a6127738da037da/index_9.m3u8
-#EXTINF:-1 tvg-logo="POSTER_URL_002" group-title="Movies",Movie 02 | मूवी 02
-VIDEO_URL_002
+#EXTINF:-1 tvg-logo="POSTER_URL_002" group-title="Movies",SONY MAX
+https://jiotvcod.cdn.jio.com/bpk-tv/SonyMAX_MOB/WDVCatchup/index.mpd?begin=20261210T065900&end=20261210T093300|Cookie=__hdnea__=st=1796905007~exp=1796991407~acl=/*~hmac=68b6d7890e2e086bd2b63b2d5dd446f1858724fda8c33d854ce145869b5c3157&drmScheme=clearkey&drmLicense=2ea699564c8355398cc1e542f1532c57:11c70882175a030ab412e2e9f6cb9f14,2a6036020f55532084edfbd073242699:7b93e95013ba61ec372e45b8c5b08aca,9d2bfb4c9aa45ac488bd92ec0e351217:c980b395f0be528c4233417ef6305274,57ab6f1896c75c19b06f76dd148a9de4:0c169c63d374afc9f4b3ce084b08d754
 #EXTINF:-1 tvg-logo="POSTER_URL_003" group-title="Movies",Movie 03 | मूवी 03
 VIDEO_URL_003
 #EXTINF:-1 tvg-logo="POSTER_URL_004" group-title="Movies",Movie 04 | मूवी 04
