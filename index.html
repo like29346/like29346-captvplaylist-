@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAP TV DATA — Accounts & Admin</title>
+<style>
+:root{color-scheme:dark;--bg:#050606;--panel:rgba(20,24,22,.78);--tile:rgba(255,255,255,.045);--line:rgba(255,255,255,.12);--txt:#f4f7f4;--muted:#a7b2aa;--green:#19c37d;--orange:#ff8a32;--good:#19c37d}
+[data-theme=light]{color-scheme:light;--bg:#f2f5f2;--panel:rgba(255,255,255,.78);--tile:rgba(255,255,255,.55);--line:rgba(20,40,28,.13);--txt:#17221b;--muted:#617067}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(850px 480px at 0 0,rgba(25,195,125,.10),transparent 65%),radial-gradient(760px 420px at 100% 0,rgba(255,138,50,.09),transparent 65%),var(--bg);color:var(--txt);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{max-width:1120px;margin:auto;padding:18px}header,.row,.brand,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{justify-content:flex-start}.logo{width:52px;height:52px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#19c37d,#08794d 58%,#ff8a32);font-weight:1000;font-size:19px;color:#06140d;box-shadow:0 9px 28px #19c37d35;letter-spacing:-1px;border:1px solid #ffffff30}.muted,small{color:var(--muted)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);border-radius:13px;background:var(--tile);color:var(--txt);text-decoration:none;cursor:pointer;font-weight:750;transition:.18s}.btn:hover{transform:translateY(-1px);border-color:#19c37d88}.primary{background:linear-gradient(110deg,#19c37d,#0c9a61);border:0;color:#04140c}.orange{background:linear-gradient(110deg,#ff9b45,#f07820);border:0;color:#211006}.danger{color:#fecdd3;border-color:#fb718555}.hero,.panel,.tile{background:var(--panel);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 50px #0002}.hero{padding:34px;margin-top:22px}.hero h1{font-size:clamp(30px,6vw,50px);line-height:1.12;margin:10px 0}.grad{background:linear-gradient(90deg,#24d895,#ff9a4d);background-clip:text;-webkit-background-clip:text;color:transparent}.panel{padding:24px;margin-top:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.tile{padding:18px;box-shadow:none}.field{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--tile);color:var(--txt);margin:7px 0 14px;outline:none}.field:focus{border-color:#19c37d;box-shadow:0 0 0 3px #19c37d20}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fieldlabel{display:block;font-size:13px;color:var(--muted)}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tab.active{border-color:var(--green);box-shadow:0 0 0 2px #19c37d22}.hidden{display:none!important}.notice{padding:14px;border-radius:14px;background:#19c37d0d;border:1px solid #19c37d38;color:var(--muted);font-size:13px;margin-top:14px}.status{font-size:13px;padding:12px;border-radius:12px;background:var(--tile);margin-top:10px}.listitem{padding:12px;border:1px solid var(--line);border-radius:12px;margin:8px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}footer{text-align:center;padding:28px 12px;color:var(--muted);font-size:12px}.feature-icon{font-size:25px;margin-bottom:8px}.captcha-row{display:flex;align-items:end;gap:10px}.captcha-row label{flex:1}.captcha-row .field{font-size:18px;min-height:52px}.captcha-row .btn{min-height:52px;white-space:nowrap}.hero-kicker{color:var(--green);font-weight:800;letter-spacing:2px;font-size:11px}.section-lead{max-width:760px;color:var(--muted)}.admin-entry{display:none!important}
+@media(max-width:620px){.formgrid{grid-template-columns:1fr}.hero{padding:22px}.panel{padding:17px}.captcha-row{align-items:stretch}.captcha-row .btn{padding:10px}.wrap{padding:12px}}
+</style></head>
+<body><main class="wrap">
+<header><div class="brand"><div class="logo">CAP</div><div><b>CAP TV DATA</b><small style="display:block;letter-spacing:2px">PLAYLIST HUB</small></div></div><div class="actions"><a class="btn" href="https://t.me/+9_ZLxaZwUcszM2Fl" target="_blank" rel="noopener">✈ Telegram</a><button class="btn" id="themeBtn" type="button">◐ Dark / Light</button></div></header>
+<section class="hero"><div class="hero-kicker">WELCOME TO YOUR PLAYLIST HUB</div><h1>All your media links,<br><span class="grad">in one organised place.</span></h1><p class="section-lead">CAP TV DATA एक आसान playlist library है। अकाउंट बनाकर लॉगिन करें और उपलब्ध playlists को एक ही जगह से देखें। साफ-सुथरा अनुभव, सुरक्षित अकाउंट और मोबाइल-फ्रेंडली डिज़ाइन।</p><div class="actions" style="margin-top:20px"><a class="btn primary" href="#authPanel">Get Started</a><a class="btn orange" href="https://youtube.com/@hub4u-club?si=wJNzi9zhZR-VQAay" target="_blank" rel="noopener">▶ YouTube</a><a class="btn" href="https://t.me/+n5TDYLKia1RkZjI1" target="_blank" rel="noopener">✈ Telegram Updates</a><a class="btn" href="https://t.me/pppevshzvbh" target="_blank" rel="noopener">✈ Sports Updates</a></div></section>
+
+<section class="panel" id="authPanel"><h2>Account Access</h2><div class="tabs"><button class="btn tab active" data-tab="signup">Create Account</button><button class="btn tab" data-tab="login">Login</button><button class="btn tab admin-entry" id="adminTab" data-tab="adminLogin">Admin</button></div>
+<div id="signupBox"><h3>नया अकाउंट बनाएँ</h3><div class="formgrid">
+<label class="fieldlabel">ईमेल आईडी<input class="field" id="regEmail" type="email" autocomplete="email" placeholder="name@example.com"></label>
+<label class="fieldlabel">यूज़रनेम<input class="field" id="regUser" autocomplete="username" placeholder="अपना username"></label>
+<label class="fieldlabel">पासवर्ड<input class="field" id="regPass" type="password" autocomplete="new-password" placeholder="कम से कम 10 अक्षर"></label>
+<label class="fieldlabel">पासवर्ड दोबारा डालें<input class="field" id="regPass2" type="password" autocomplete="new-password" placeholder="पासवर्ड फिर से"></label>
+</div><div class="captcha-row"><label class="fieldlabel">CAPTCHA का जवाब: <b id="captchaQuestion"></b><input class="field" id="captchaAnswer" inputmode="numeric" placeholder="यहाँ जवाब लिखें"></label><button class="btn orange" id="refreshCaptcha" type="button">↻ नया CAPTCHA</button></div>
+<button class="btn primary" id="signupBtn">Create Account</button></div>
+<div id="loginBox" class="hidden"><h3>Viewer Login</h3><label class="fieldlabel">ईमेल या यूज़रनेम<input class="field" id="loginId" autocomplete="username"></label><label class="fieldlabel">पासवर्ड<input class="field" id="loginPass" type="password" autocomplete="current-password"></label><button class="btn primary" id="loginBtn">Login</button></div>
+<div id="adminLoginBox" class="hidden"><h3>Admin Login</h3><label class="fieldlabel">Admin Username<input class="field" id="adminUser" autocomplete="username" placeholder="Admin username"></label><label class="fieldlabel">Admin Password<input class="field" id="adminPass" type="password" autocomplete="current-password" placeholder="Admin password"></label><button class="btn primary" id="adminLoginBtn">Admin Login</button></div>
+<div id="authStatus" class="status" aria-live="polite">स्वागत है! नया अकाउंट बनाएँ या अपने अकाउंट में लॉगिन करें।</div>
+</section>
+
+<section class="panel" id="aboutPanel"><h2>CAP TV DATA में क्या मिलेगा?</h2><p class="section-lead">यह प्लेटफॉर्म playlists को व्यवस्थित तरीके से उपलब्ध कराने के लिए बनाया गया है। लॉगिन के बाद आपकी अनुमति वाले links और library items दिखाई देंगे।</p><div class="grid"><div class="tile"><div class="feature-icon">📚</div><b>Playlist Library</b><p class="muted">एक ही जगह पर categories के अनुसार उपलब्ध playlists देखें।</p></div><div class="tile"><div class="feature-icon">🔐</div><b>Personal Account</b><p class="muted">अपने अकाउंट से लॉगिन करें और अपनी library तक पहुँचें।</p></div><div class="tile"><div class="feature-icon">📱</div><b>Mobile Friendly</b><p class="muted">मोबाइल और डेस्कटॉप दोनों पर सरल और साफ अनुभव।</p></div></div><div class="notice">कृपया केवल अपने या उपयोग की अनुमति वाले playlist links का ही उपयोग करें।</div></section>
+
+<section class="panel hidden" id="viewerPanel"><div class="row"><div class="brand"><img id="profileImage" alt="Profile image" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid #8b5cf6"><div><h2>Viewer Dashboard</h2><p class="muted" id="viewerWelcome">आप लॉगिन हैं।</p></div></div><div class="actions"><button class="btn" id="changePassBtn">Change Password</button><button class="btn" id="viewerLogout">Logout</button></div></div>
+<div id="changePassBox" class="tile hidden"><h3>पासवर्ड बदलें</h3><input class="field" id="oldPassword" type="password" placeholder="Current password"><input class="field" id="newPassword" type="password" placeholder="New password (कम से कम 10 अक्षर)"><input class="field" id="newPassword2" type="password" placeholder="Confirm new password"><button class="btn primary" id="saveNewPassword">Update Password</button><div id="passwordStatus" class="status"></div></div><h3>Playlist Library</h3><div id="viewerCards" class="grid"><div class="tile">Backend जुड़ने के बाद playlists यहाँ दिखेंगी।</div></div><div class="notice">यह पेज केवल अपने या अधिकृत playlist links के लिए है।</div></section>
+
+<section class="panel hidden" id="adminPanel"><div class="row"><div><h2>⚙ Admin Dashboard</h2><p class="muted">Playlist और वेबसाइट के सभी public links मैनेज करें।</p></div><button class="btn" id="adminLogout">Logout</button></div>
+<div class="tabs"><button class="btn tab active" data-admin-tab="playlists">Playlists</button><button class="btn tab" data-admin-tab="social">Social Links</button><button class="btn tab" data-admin-tab="steps">Access Steps</button><button class="btn tab" data-admin-tab="maintenance">Maintenance</button><button class="btn tab" data-admin-tab="users">Users</button></div>
+<div id="adminPlaylists"><h3>＋ Playlist जोड़ें / बदलें</h3><div class="formgrid">
+<label class="fieldlabel">Playlist का नाम<input class="field" id="plName" placeholder="Movies Playlist"></label>
+<label class="fieldlabel">Category<select class="field" id="plCategory"><option>Movies</option><option>Apps</option><option>Sports</option><option>OTT</option><option>Music</option><option>Other</option></select></label>
+<label class="fieldlabel">Playlist URL<input class="field" id="plUrl" placeholder="https://.../playlist.m3u"></label>
+<label class="fieldlabel">Icon / Emoji<input class="field" id="plIcon" placeholder="🎬"></label>
+</div><button class="btn primary" id="savePlaylist">Save Playlist</button><div id="playlistAdminList"></div></div>
+<div id="adminSocial" class="hidden"><h3>Social / Community Links</h3><div class="formgrid">
+<label class="fieldlabel">Official Telegram<input class="field" id="socialTelegram" placeholder="https://t.me/..."></label>
+<label class="fieldlabel">YouTube Channel<input class="field" id="socialYoutube" placeholder="https://youtube.com/..."></label>
+<label class="fieldlabel">Movie Updates<input class="field" id="socialMovies" placeholder="https://t.me/..."></label>
+<label class="fieldlabel">Sports Updates<input class="field" id="socialSports" placeholder="https://t.me/..."></label>
+<label class="fieldlabel">Backup Channel<input class="field" id="socialBackup" placeholder="https://t.me/..."></label>
+</div><button class="btn primary" id="saveSocial">Save Social Links</button></div>
+<div id="adminSteps" class="hidden"><h3>Access Step Links</h3><div class="formgrid">
+<label class="fieldlabel">Step 1 — Promo / YouTube URL<input class="field" id="step1Url" placeholder="https://..."></label>
+<label class="fieldlabel">Step 2 — Community URL<input class="field" id="step2Url" placeholder="https://..."></label>
+<label class="fieldlabel">Step 3 — Video URL<input class="field" id="step3Url" placeholder="https://..."></label>
+<label class="fieldlabel">Step 3 Timer (seconds)<input class="field" id="step3Time" type="number" min="1" max="600" value="30"></label>
+</div><button class="btn primary" id="saveSteps">Save Access Steps</button><p class="muted">Timer पूरा होना subscription या video देखने का प्रमाण नहीं है।</p></div>
+<div id="adminMaintenance" class="hidden"><h3>Website Maintenance Mode</h3>
+<p class="muted">इसे ON करने पर लॉगिन किए हुए viewers को बंद न होने वाला update popup दिखेगा। OFF करने पर साइट फिर सामान्य हो जाएगी।</p>
+<label class="fieldlabel"><input id="maintenanceEnabled" type="checkbox"> Maintenance / Update Mode चालू करें</label>
+<div class="formgrid">
+<label class="fieldlabel">शुरू होने की तारीख<input class="field" id="maintenanceStart" type="date"></label>
+<label class="fieldlabel">समाप्त होने की तारीख<input class="field" id="maintenanceEnd" type="date"></label>
+<label class="fieldlabel">Telegram Button 1 URL<input class="field" id="maintenanceTg1" placeholder="https://t.me/..."></label>
+<label class="fieldlabel">Telegram Button 2 URL<input class="field" id="maintenanceTg2" placeholder="https://t.me/..."></label>
+<label class="fieldlabel">YouTube URL<input class="field" id="maintenanceYt" placeholder="https://youtube.com/..."></label>
+<label class="fieldlabel">Optional Video URL<input class="field" id="maintenanceVideo" placeholder="https://..."></label>
+</div>
+<label class="fieldlabel">Viewer के लिए संदेश<textarea class="field" id="maintenanceMessage" rows="3">Dear Customer, हम आपकी बेहतरी के लिए वेबसाइट अपडेट कर रहे हैं। डेली अपडेट पाने के लिए हमारे Telegram और YouTube चैनल से जुड़ें।</textarea></label>
+<button class="btn primary" id="saveMaintenance">Save Maintenance Settings</button>
+</div>
+<div id="adminUsers" class="hidden"><h3>Registered Users</h3><p class="muted">यूज़र सूची केवल सुरक्षित backend से लोड होगी। पासवर्ड कभी भी admin list में नहीं दिखेंगे।</p><div id="usersList" class="status">Backend connection pending.</div></div>
+<div id="adminStatus" class="status">Admin API अभी configure नहीं है।</div>
+</section>
+<div id="maintenanceOverlay" class="hidden" style="position:fixed;inset:0;z-index:9999;background:#030611ed;backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:center;padding:14px">
+<div style="width:min(100%,390px);max-height:90vh;overflow:auto;background:linear-gradient(155deg,#182238,#0b1220);border:1px solid #64748b66;border-radius:22px;padding:20px;box-shadow:0 24px 90px #000b;color:#f8fafc;text-align:center">
+<div style="font-size:32px">🛠️</div><h2 style="margin:8px 0">Website Update</h2><p id="maintenanceDates" style="color:#67e8f9;font-weight:700"></p>
+<p id="maintenancePopupMessage" style="line-height:1.6;color:#dbeafe">Dear Customer, हम आपकी बेहतरी के लिए वेबसाइट अपडेट कर रहे हैं। डेली अपडेट पाने के लिए हमारे Telegram और YouTube चैनल से जुड़ें।</p>
+<div id="maintenanceVideoBox" class="hidden" style="margin:12px 0"><a id="maintenanceVideoLink" class="btn" target="_blank" rel="noopener">▶ Watch Update Video</a></div>
+<div class="grid" style="grid-template-columns:1fr;gap:9px"><a id="maintenanceTg1Button" class="btn primary" target="_blank" rel="noopener">✈ Telegram Channel 1</a><a id="maintenanceTg2Button" class="btn primary" target="_blank" rel="noopener">✈ Telegram Channel 2</a><a id="maintenanceYtButton" class="btn" target="_blank" rel="noopener">▶ YouTube Channel</a></div>
+<p style="font-size:12px;color:#94a3b8;margin:14px 0 0">कृपया अपडेट पूरा होने तक प्रतीक्षा करें। यह संदेश वेबसाइट एडमिन द्वारा हटाए जाने पर ही बंद होगा।</p>
+</div></div>
+<footer>© <span id="year"></span> CAP TV DATA · All rights reserved.</footer>
+</main>
+<script>
+/*
+  CAP TV DATA FRONTEND.
+  Set API_BASE to your deployed Cloudflare Worker URL.
+  Required endpoints:
+  POST /api/register, POST /api/login, POST /api/admin/login,
+  POST /api/admin/logout, GET/POST/DELETE /api/admin/playlists,
+  GET/POST /api/admin/settings, GET /api/admin/users,
+  GET /api/playlists.
+  Never put admin passwords or password hashes in this file.
+*/
+const API_BASE = ""; // अपना secure API endpoint यहाँ configure करें
+const $=id=>document.getElementById(id);
+let captchaA=0,captchaB=0,adminToken="",viewerToken="";
+$("profileImage").src="";
+function fmtDate(v){if(!v)return "";let d=new Date(v+"T00:00:00");return d.toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})}
+function setLink(id,url){let a=$(id);if(url){a.href=url;a.classList.remove("hidden")}else{a.removeAttribute("href");a.classList.add("hidden")}}
+async function checkMaintenance(){try{let d=await api("/api/maintenance","GET",null,viewerToken);let m=d.maintenance||d;if(!m.enabled)return;
+$("maintenanceDates").textContent=(fmtDate(m.startDate)||"")+(m.startDate&&m.endDate?" — ":"")+(fmtDate(m.endDate)||"");
+$("maintenancePopupMessage").textContent=m.message||"Dear Customer, हम आपकी बेहतरी के लिए वेबसाइट अपडेट कर रहे हैं। डेली अपडेट पाने के लिए हमारे Telegram और YouTube चैनल से जुड़ें।";
+setLink("maintenanceTg1Button",m.telegram1);setLink("maintenanceTg2Button",m.telegram2);setLink("maintenanceYtButton",m.youtube);
+if(m.video){$("maintenanceVideoLink").href=m.video;$("maintenanceVideoBox").classList.remove("hidden")}else{$("maintenanceVideoBox").classList.add("hidden")}
+$("maintenanceOverlay").classList.remove("hidden");document.body.style.overflow="hidden";
+}catch(e){console.warn("Maintenance status unavailable",e.message)}}
+function say(id,msg){$(id).textContent=msg}
+function makeCaptcha(){captchaA=Math.floor(Math.random()*8)+2;captchaB=Math.floor(Math.random()*8)+1;$("captchaQuestion").textContent=`${captchaA} + ${captchaB} = ?`;$("captchaAnswer").value=""}
+function tab(name){["signup","login","adminLogin"].forEach(x=>$(x+"Box").classList.toggle("hidden",x!==name));document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===name))}
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+function adminTab(name){["playlists","social","steps","maintenance","users"].forEach(x=>$("admin"+x[0].toUpperCase()+x.slice(1)).classList.toggle("hidden",x!==name));document.querySelectorAll("[data-admin-tab]").forEach(b=>b.classList.toggle("active",b.dataset.adminTab===name))}
+document.querySelectorAll("[data-admin-tab]").forEach(b=>b.onclick=()=>adminTab(b.dataset.adminTab));
+async function api(path,method="GET",body=null,token=""){if(!API_BASE)throw new Error("Backend API URL अभी configure नहीं है।");let r=await fetch(API_BASE+path,{method,headers:{"Content-Type":"application/json",...(token?{Authorization:"Bearer "+token}:{})},...(body?{body:JSON.stringify(body)}:{})});let data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(data.error||"Request failed");return data}
+$("refreshCaptcha").onclick=makeCaptcha;makeCaptcha();
+$("signupBtn").onclick=async()=>{let email=$("regEmail").value.trim(),username=$("regUser").value.trim(),password=$("regPass").value,password2=$("regPass2").value,answer=Number($("captchaAnswer").value);if(!email||!username||!password){say("authStatus","सभी जरूरी जानकारी भरें।");return}if(password!==password2){say("authStatus","दोनों पासवर्ड एक जैसे नहीं हैं।");return}if(password.length<10){say("authStatus","पासवर्ड कम से कम 10 अक्षरों का रखें।");return}if(answer!==captchaA+captchaB){say("authStatus","CAPTCHA गलत है। नया CAPTCHA भरें।");makeCaptcha();return}try{let d=await api("/api/register","POST",{email,username,password});say("authStatus",d.message||"Registration सफल। अब Login करें।");tab("login")}catch(e){say("authStatus",e.message)}};
+$("loginBtn").onclick=async()=>{try{let d=await api("/api/login","POST",{identity:$("loginId").value.trim(),password:$("loginPass").value});viewerToken=d.token;say("authStatus","Login सफल।");$("authPanel").classList.add("hidden");$("viewerPanel").classList.remove("hidden");$("viewerWelcome").textContent="स्वागत है, "+(d.username||"Viewer");loadViewer();checkMaintenance()}catch(e){say("authStatus",e.message)}};
+$("adminLoginBtn").onclick=async()=>{try{let d=await api("/api/admin/login","POST",{username:$("adminUser").value.trim(),password:$("adminPass").value});adminToken=d.token;say("authStatus","Admin login सफल।");$("authPanel").classList.add("hidden");$("adminPanel").classList.remove("hidden");loadAdmin()}catch(e){say("authStatus",e.message)}};
+async function loadViewer(){try{let d=await api("/api/playlists","GET",null,viewerToken);$("viewerCards").innerHTML="";(d.playlists||[]).forEach(p=>{let el=document.createElement("article");el.className="tile";let h=document.createElement("h3");h.textContent=(p.icon||"📁")+" "+p.name;let b=document.createElement("button");b.className="btn primary";b.textContent="Generate / Get Link";b.onclick=()=>alert("Link generation endpoint को backend में जोड़ना बाकी है।");el.append(h,b);$("viewerCards").append(el)})}catch(e){$("viewerCards").textContent=e.message}}
+async function loadAdmin(){try{let s=await api("/api/admin/settings","GET",null,adminToken);let m=s.maintenance||{};$("maintenanceEnabled").checked=!!m.enabled;$("maintenanceStart").value=m.startDate||"";$("maintenanceEnd").value=m.endDate||"";$("maintenanceMessage").value=m.message||$("maintenanceMessage").value;$("maintenanceTg1").value=m.telegram1||"";$("maintenanceTg2").value=m.telegram2||"";$("maintenanceYt").value=m.youtube||"";$("maintenanceVideo").value=m.video||"";let d=await api("/api/admin/playlists","GET",null,adminToken);$("playlistAdminList").innerHTML="";(d.playlists||[]).forEach(p=>{let el=document.createElement("div");el.className="listitem";let s=document.createElement("span");s.textContent=(p.icon||"📁")+" "+p.name+" · "+p.category;let del=document.createElement("button");del.className="btn danger";del.textContent="Delete";del.onclick=async()=>{try{await api("/api/admin/playlists/"+encodeURIComponent(p.id),"DELETE",null,adminToken);loadAdmin()}catch(e){say("adminStatus",e.message)}};el.append(s,del);$("playlistAdminList").append(el)})}catch(e){say("adminStatus",e.message)}}
+$("savePlaylist").onclick=async()=>{try{let d=await api("/api/admin/playlists","POST",{name:$("plName").value.trim(),category:$("plCategory").value,url:$("plUrl").value.trim(),icon:$("plIcon").value.trim()},adminToken);say("adminStatus",d.message||"Playlist saved.");loadAdmin()}catch(e){say("adminStatus",e.message)}};
+$("saveSocial").onclick=async()=>{try{await api("/api/admin/settings","POST",{social:{telegram:$("socialTelegram").value,youtube:$("socialYoutube").value,movies:$("socialMovies").value,sports:$("socialSports").value,backup:$("socialBackup").value}},adminToken);say("adminStatus","Social links saved.")}catch(e){say("adminStatus",e.message)}};
+$("saveSteps").onclick=async()=>{try{await api("/api/admin/settings","POST",{steps:{step1:$("step1Url").value,step2:$("step2Url").value,step3:$("step3Url").value,step3Seconds:Number($("step3Time").value)}},adminToken);say("adminStatus","Access steps saved.")}catch(e){say("adminStatus",e.message)}};
+$("changePassBtn").onclick=()=>$("changePassBox").classList.toggle("hidden");
+$("saveNewPassword").onclick=async()=>{let a=$("newPassword").value,b=$("newPassword2").value;if(a.length<10||a!==b){say("passwordStatus","नया पासवर्ड कम से कम 10 अक्षर का हो और दोनों बार एक जैसा हो।");return}try{let d=await api("/api/account/change-password","POST",{currentPassword:$("oldPassword").value,newPassword:a},viewerToken);say("passwordStatus",d.message||"पासवर्ड बदल गया।");$("oldPassword").value=$("newPassword").value=$("newPassword2").value=""}catch(e){say("passwordStatus",e.message)}};
+$("saveMaintenance").onclick=async()=>{try{let d=await api("/api/admin/maintenance","POST",{enabled:$("maintenanceEnabled").checked,startDate:$("maintenanceStart").value,endDate:$("maintenanceEnd").value,message:$("maintenanceMessage").value,telegram1:$("maintenanceTg1").value,telegram2:$("maintenanceTg2").value,youtube:$("maintenanceYt").value,video:$("maintenanceVideo").value},adminToken);say("adminStatus",d.message||"Maintenance settings saved.")}catch(e){say("adminStatus",e.message)}};
+$("viewerLogout").onclick=()=>location.reload();$("adminLogout").onclick=()=>location.reload();
+const adminMode=new URLSearchParams(location.search).get("mode")==="admin";
+if(adminMode){$("adminTab").classList.remove("admin-entry");$("adminTab").classList.remove("hidden");}
+$("themeBtn").onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="light"?"dark":"light";};
+
+$("year").textContent=new Date().getFullYear();
+</script></body></html>
